@@ -276,6 +276,10 @@ public static class ArtifactCompiler
                 if (removedCopies.Contains(spell)) continue;
                 if (unlocked.Add(spell))
                     allBoosts.Add($"UnlockSpell({spell})");
+                // A spell that lives in a linked container shows only inside it, so a character
+                // that was given the spell alone never sees it: the container is granted too.
+                if (LinkedContainerOf(spell, art, resolver) is { } linked && unlocked.Add(linked))
+                    allBoosts.Add($"UnlockSpell({linked})");
             }
         }
         // Always write Boosts to override inherited value from base
@@ -824,6 +828,23 @@ public static class ArtifactCompiler
             IconFiles = iconFiles,
             Warnings = warnings,
         };
+    }
+
+    /// <summary>
+    /// The container a spell is a child of when that container is a linked one
+    /// (<c>IsLinkedSpellContainer</c>: it lists no <c>ContainerSpells</c> and collects the spells
+    /// that name it in <c>SpellContainerID</c>); null for any other spell. Spells with a card of
+    /// their own on the item are left alone, their container links are restated by the card.
+    /// </summary>
+    private static string? LinkedContainerOf(string spell, ArtifactDefinition art, Parsing.StatsResolver? resolver)
+    {
+        if (resolver == null || art.Spells.Any(s => s.Name.Equals(spell, StringComparison.OrdinalIgnoreCase)))
+            return null;
+        var container = resolver.ResolveAll(spell).GetValueOrDefault("SpellContainerID");
+        if (string.IsNullOrEmpty(container)) return null;
+        var flags = resolver.ResolveAll(container).GetValueOrDefault("SpellFlags") ?? "";
+        return flags.Split(';', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+            .Contains("IsLinkedSpellContainer", StringComparer.Ordinal) ? container : null;
     }
 
     private static readonly System.Text.RegularExpressions.Regex UnlockSpellRegex =
