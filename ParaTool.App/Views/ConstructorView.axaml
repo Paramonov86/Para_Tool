@@ -1134,12 +1134,16 @@
                                                         <Button Background="Transparent" BorderThickness="0"
                                                                 HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
                                                                 Padding="0" Cursor="Hand" Name="PassiveToggleBtn" Tag="{Binding}">
-                                                            <Grid ColumnDefinitions="Auto,*">
+                                                            <Grid ColumnDefinitions="Auto,*,Auto">
                                                                 <TextBlock Text="▸" FontSize="{DynamicResource FontSize12}" Foreground="{StaticResource AccentLightBrush}"
                                                                            VerticalAlignment="Center" Margin="0,0,6,0" Width="12" />
                                                                 <TextBlock Grid.Column="1" Text="{Binding Name}" FontSize="{DynamicResource FontSize12}" FontWeight="SemiBold"
                                                                            Foreground="{StaticResource GoldBrush}"
                                                                            ToolTip.Tip="{Binding StatName}" />
+                                                                <TextBlock Grid.Column="2" Text="{Binding AuraText}" IsVisible="{Binding IsAura}"
+                                                                           FontSize="{DynamicResource FontSize10}" Foreground="{StaticResource AccentLightBrush}"
+                                                                           VerticalAlignment="Center" Margin="8,0,0,0"
+                                                                           ToolTip.Tip="{Binding TipStatusAura, Source={x:Static loc:Loc.Instance}}" />
                                                             </Grid>
                                                         </Button>
                                                         <Button Grid.Column="1" Name="RemovePassiveBtn" Tag="{Binding}"

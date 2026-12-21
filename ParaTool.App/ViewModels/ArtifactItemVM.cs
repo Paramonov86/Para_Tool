@@ -1290,6 +1290,19 @@ public partial class PassiveVM : ObservableObject
 
     public string StatName => Passive.Name;
 
+    /// <summary>Radius of the aura this passive creates, or null when it is not an aura.</summary>
+    private string? AuraRadius => PassiveAura.FindRadius(Passive.StatsFunctors, statusId =>
+    {
+        var own = _parent.Artifact.Statuses.FirstOrDefault(
+            st => st.Name.Equals(statusId, StringComparison.OrdinalIgnoreCase));
+        return own != null ? own.AuraRadius
+            : Controls.BoostBlocksEditor.GlobalResolver?.Resolve(statusId, "AuraRadius");
+    });
+
+    public bool IsAura => AuraRadius != null;
+
+    public string AuraText => AuraRadius is { } r ? $"{Loc.Instance.LblStatusAura} {r}" : "";
+
     /// <summary>True if passive has localized content to show in preview.</summary>
     public bool HasVisibleLoca => !string.IsNullOrWhiteSpace(EditDisplayName) || !string.IsNullOrWhiteSpace(EditDescription);
 
@@ -1385,7 +1398,14 @@ public partial class PassiveVM : ObservableObject
     public string EditStatsFunctors
     {
         get => Passive.StatsFunctors;
-        set { Passive.StatsFunctors = value ?? ""; _parent.RecordEdit(); OnPropertyChanged(); }
+        set
+        {
+            Passive.StatsFunctors = value ?? "";
+            _parent.RecordEdit();
+            OnPropertyChanged();
+            OnPropertyChanged(nameof(IsAura));
+            OnPropertyChanged(nameof(AuraText));
+        }
     }
 
     public string? EditIcon
