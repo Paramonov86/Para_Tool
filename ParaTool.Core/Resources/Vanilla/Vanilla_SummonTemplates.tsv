@@ -40,6 +40,7 @@ templateUuid	stats	displayNameHandle	name_en	name_ru
 4d1342a2-ff82-4b5e-9c4f-5c758e4ba865	TWN_Brewer_Imp_Lightning	hfbbbf75cg9400g4eb2gb265g3c37ac3e3e91	Lightning Hallucination	Грозовая галлюцинация
 4f097abb-32ee-4e9e-9217-a6c19a0ebfde	Helper_Countercharm			
 4feb37e1-75c5-4025-8587-f9c4390f12e3	Helper_Countercharm			
+51a57276-0d58-46a6-b591-9438824403b1	HoundOfIllOmen_Splinter	h958c4df5g6df5g465fg98a5gc65499527e15	Splintered Shadow Hound	Гончая осколка тени
 51d358dc-3f03-4527-8881-20bde920f650	Helper_Countercharm			
 533d21da-878c-421d-a372-54e0125ae3bb	Companion_Bear_5	hd2340ebeg86d3g4090g819ag02aff7b1a31c	Ursa Major	Ursa Major
 557fec99-a8d7-466e-8b33-517082e5d8fb	Companion_Wolf_8	hf69b8d7fg15ecg4f4dg9d93gf1e1d626307a	Lupus Major	Lupus Major
@@ -66,6 +67,7 @@ templateUuid	stats	displayNameHandle	name_en	name_ru
 7a74e578-0a94-4f66-a192-4cda690fc041	Companion_Raven_7	h333f1c04g431bg48f3gb9a8g70b8d3e21b95	Corvus Major	Corvus Major
 7c268674-e265-4d87-aca3-a2ed18d85816	TWN_Brewer_Imp_Poison	h060e52d3g41d3g4a0egb6e6gb09150f7a03a	Poison Hallucination	Ядовитая галлюцинация
 8213faca-b4ca-44f3-84c0-2ece473a91ed	Companion_Wolf_7	hf465ead8g39b0g45e3gada4gbe7283c8c0ea	Wolf	Волк
+82d6ff04-db9d-4b02-82aa-fd4db21f5b7d	AnimateDead_Zombie__Horde	h1d79c26eg31abg413egaf32ga3062ff07ea3	Zombie	Зомби
 88a6c664-877c-4d6e-81ad-dd377df2634e	Fire_Elemental	hbaa775bagfe8eg4fe4gb383g6fc1916c661c	Fire Elemental	Элементаль огня
 8f878065-565d-4a74-9d7b-cc41fad7e720	Companion_Raven_Flock	h8e74a25dg7c94g44b5g8ef2g98af391cb1cc	Corvus	Corvus
 9100d053-dfad-4e6d-b638-dbc24b89644f	Spider_Giant_Ranged	h16edb279g86c2g421eg8192gadd1943fcd5d	Conjured Spider	Призванный паук
@@ -82,10 +84,12 @@ a4ca1c8f-d59b-4393-9c06-987713f8f74d	FlamingSphere	h41611a1bgbe6dg4563g8bbfgbe0b
 a4d03902-0382-4f88-866d-3bb2225a69a3	MinorIllusion	hffa7248dg482dg4ba1g82b0g1ff75c5d3e75	Cat	Кошка
 a6297d2a-5c08-4206-a661-00a776802160	Companion_Boar_8	h5de6b6d4gfbdeg4fadg9df2g074e023b0454	Verres Major	Verres Major
 aa0bc9e6-65db-4471-9c35-8ff3412212d6	Companion_Boar_11	h63b9eaecg2876g4318gbb4dg111520975876	Verres Calamitosus	Verres Calamitosus
+ae379142-0051-4df0-ad01-f27292014705	AccursedSpectre_Primordial_Summon	h0756839cg8347g477bg99e1g84b96b290699	Primordial Spectre	Первозданный призрак
 af547ac0-c5fb-481d-9d67-8da3799aef5a	Deva_PlanarAlly	haade74bdga00eg4c24g8bc3g1e70cadcabcd	Deva	Дэва
 b03f4282-ad07-4f6a-8ee5-a56ea3558a14	LOW_GreaseWizard_Mephit	h6f450f73g7ff8g4259gbcb5g0db5e4259496	Young Grease Mephit	Молодой жирный мефит
 b3098165-f613-4f1b-a792-62cba1285ec5	Halberd_Coins	h911568c7g8cf8g42ecg9c37g18f35dd62865	Coin Halberd	Алебарда из монет
 b3b9353a-4b03-4599-bcc2-a0b86807f430	SpiritualWeapon_Halberd	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
+b40e3221-6b0a-44a5-8230-823552ad475c	AccursedSpectre_Mundane_Summon	h9ab31b59g88d4g4a55ga300g5a5270477e4a	Mundane Spectre	Простой призрак
 b428c4e0-d3ca-449c-a5c5-9e0fb310081a	Companion_Wolf_5	h46349823g648dg4b2fg90a1gc7e5d40544f5	Lupus Major	Lupus Major
 b5bd29ba-8105-4123-920f-a2c64a4e1dfc	Earth_Myrmidon	h552a1f59g4898g4060ga40fg367d6ce46a24	Earth Myrmidon	Прислужник земли
 b5deaa14-03b5-41c6-8372-7a9d758b4dfb	FindFamiliar_Dog	h49577017gbdd0g4a69gb6f3gbfe24bee3d02	Scratch	Шкряб
@@ -110,6 +114,7 @@ ca66e982-91f6-4b60-8ebc-d4c4f2568f0c	Companion_Bear_7	hfdd421edgbb72g4689gafa7g5
 ca69f1a8-28c6-4eb3-863e-fa95040dc7e7	Companion_Raven	hefa2b8dfga29ag43c0g8894g2066876e80ce	Corvus	Corvus
 cc908c12-5f3f-42ae-b28c-c215c396b4bf	MinorIllusion	h91694715g52fcg44c9g817fgf34474a39792	Illusory Double	Иллюзорный двойник
 d243badc-a763-4d9e-8037-2da9c3e39d5e	GuardianOfFaith	h2ac268f1g864bg4b3fg926agc4c3f3282cbc	Guardian of Faith	Страж веры
+d24581d5-dfb8-496d-ae86-c0b0a00e53f6	AccursedSpectre_Feeble_Summon	hb08828fdg3e12g4c3eg9c8bg3aa5af471856	Feeble Spectre	Хилый призрак
 d4111267-1310-4663-a9f6-281a9f58221f	WakeTheDead_Ghoul	hd4f17b8cg94fdg464ega18aga8e825e8b359	Ghoul	Упырь
 d5718e22-445e-4a59-bc5b-cfc239443b01	SpiritualWeapon_Maul	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
 d58976d5-ab26-41e5-a87a-26b3e27278ba	MinorIllusion	hc338eb32g6155g43c9g90fcg596061ae42c9	Illusory Double	Иллюзорный двойник
