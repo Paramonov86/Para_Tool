@@ -160,6 +160,15 @@ public sealed class ModScanner
                         && !ampItem.ModifiedBy.Contains(mod.Name))
                         ampItem.ModifiedBy.Add(mod.Name);
                 }
+
+                // A mod that restates Rarity on an AMP item decides what the game uses; mods are
+                // applied in list order so the last one to state it wins.
+                foreach (var (statId, rarity) in mod.RarityOverrides ?? [])
+                {
+                    if (!ampItemsById.TryGetValue(statId, out var ampItem)) continue;
+                    ampItem.ResolvedRarity = rarity;
+                    ampItem.DetectedRarity = MapRarity(rarity);
+                }
             }
         }
 
@@ -732,6 +741,7 @@ public sealed class ModScanner
             var items = new List<ItemEntry>();
             var vanillaOverrides = new List<string>(); // StatIds of vanilla items this mod overrides
             var ampOverrides = new List<string>();     // StatIds of AMP items this submod rebalances
+            var rarityOverrides = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             foreach (var entry in mergedModEntries.Values)
             {
                 if (entry.Type != "Armor" && entry.Type != "Weapon") continue;
@@ -739,6 +749,7 @@ public sealed class ModScanner
                 {
                     // Track vanilla override for later marking on AMP items
                     vanillaOverrides.Add(entry.Name);
+                    RecordRarityOverride(rarityOverrides, entry);
                     continue;
                 }
 
@@ -750,6 +761,7 @@ public sealed class ModScanner
                     && ampContext.StatEntries.ContainsKey(entry.Name))
                 {
                     ampOverrides.Add(entry.Name);
+                    RecordRarityOverride(rarityOverrides, entry);
                     continue;
                 }
 
@@ -761,7 +773,10 @@ public sealed class ModScanner
                 if (ampWhitelist != null && ampWhitelist.Contains(entry.Name))
                 {
                     item.IsIntegrated = true;
-                    if (ampRarities != null && ampRarities.TryGetValue(entry.Name, out var ampRarity))
+                    // The entry's own Rarity is what the game uses; the loot-table tier is only a
+                    // stand-in for entries that do not state one.
+                    if (string.IsNullOrEmpty(item.ResolvedRarity)
+                        && ampRarities != null && ampRarities.TryGetValue(entry.Name, out var ampRarity))
                         item.DetectedRarity = ampRarity;
                     if (ampThemes != null && ampThemes.TryGetValue(entry.Name, out var themes))
                         item.DetectedThemes = themes;
@@ -775,6 +790,8 @@ public sealed class ModScanner
                 modInfo.VanillaOverrides = vanillaOverrides;
             if (ampOverrides.Count > 0)
                 modInfo.AmpOverrides = ampOverrides;
+            if (rarityOverrides.Count > 0)
+                modInfo.RarityOverrides = rarityOverrides;
 
             // A submod that only rebalances AMP is still worth reporting — the UI needs it to
             // mark the affected AMP items, and the patcher needs it to stay out of AMP's deps.
@@ -787,6 +804,12 @@ public sealed class ModScanner
         {
             return null; // Skip broken paks silently
         }
+    }
+
+    private static void RecordRarityOverride(Dictionary<string, string> target, StatsEntry entry)
+    {
+        if (entry.Data.TryGetValue("Rarity", out var rarity) && !string.IsNullOrEmpty(rarity))
+            target[entry.Name] = rarity;
     }
 
     private static ItemEntry? ResolveItem(StatsEntry entry, StatsResolver resolver)

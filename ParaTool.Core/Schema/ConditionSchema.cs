@@ -800,6 +800,7 @@ public sealed partial class ConditionSchema
         "InSurface" or "Grounded" => "Surface",
         "HasPassive" or "IsPassiveSource" or "IsPassiveOwner" => "Passive",
         "HasActionResource" or "HasUseCosts" => "Resource",
+        _ when name.Contains("Size") => "Size",
         "SavingThrow" or "SkillCheck" or "RollDieAgainstDC" => "Roll",
         "Tagged" or "HasAnyTags" or "HasNoTags" => "Tag",
         // AMP custom conditions

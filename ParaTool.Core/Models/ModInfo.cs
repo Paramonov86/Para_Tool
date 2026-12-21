@@ -29,4 +29,10 @@ public sealed class ModInfo
     /// not new items — they must not be re-added to AMP loot tables or given a skeleton entry.
     /// </summary>
     public List<string>? AmpOverrides { get; set; }
+
+    /// <summary>
+    /// Rarity this mod states on vanilla or AMP items it overrides, by StatId. The game uses
+    /// the last loaded value, so it replaces the rarity read from AMP's own entry.
+    /// </summary>
+    public Dictionary<string, string>? RarityOverrides { get; set; }
 }

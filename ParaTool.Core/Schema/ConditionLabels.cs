@@ -737,6 +737,7 @@ public static class ConditionLabels
         ["Passive"] = ("Passive", "Пассивки"),
         ["Resource"] = ("Resource", "Ресурсы"),
         ["Tag"] = ("Tag", "Теги"),
+        ["Size"] = ("Size", "Размер"),
         ["Check"] = ("Check", "Проверки"),
         ["AMP"] = ("AMP", "AMP"),
         ["General"] = ("General", "Общее"),

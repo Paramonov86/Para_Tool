@@ -30,6 +30,18 @@ public class ConditionSchemaTests
             $"Expected AMP release condition '{name}' — bundled amp_conditions.khn may be stale.");
     }
 
+    [Theory]
+    [InlineData("TargetSizeEqualOrSmaller")]
+    [InlineData("SizeEqualOrGreater")]
+    [InlineData("SizeGreater")]
+    [InlineData("SizeEqualOrSmaller")]
+    public void SizeConditions_HaveOwnCategory_SoMenuKeepsThem(string name)
+    {
+        var def = ConditionSchema.Instance.ByName[name];
+        Assert.Equal("Size", def.Category);
+        Assert.True(ConditionLabels.Categories.ContainsKey("Size"));
+    }
+
     // ── Argument dialect ───────────────────────────────────────
     // Shipped BG3/AMP stats write SavingThrow(Ability.Constitution,13) and
     // SkillCheck(Skill.Stealth,15). A quoted 'Constitution' is a string to the engine,
