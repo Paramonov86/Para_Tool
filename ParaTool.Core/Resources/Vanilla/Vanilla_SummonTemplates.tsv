@@ -3,36 +3,51 @@ templateUuid	stats	displayNameHandle	name_en	name_ru
 01051ea7-1980-448f-9e24-9951f8b39670	MinorIllusion	h476b3cf9g061eg407cgb3bbgd84b0a8cefbc	Illusory Double	Иллюзорный двойник
 011a64ae-8e3c-40b8-890d-67ae115af451	MinorIllusion	h4e573a98g7b36g4861gbff3gc5bdc8d9e369	Illusory Double	Иллюзорный двойник
 02b5e1ea-389d-4008-a247-66538709388b	Mephit_Mud_Summon	h3816cd08gc003g40ccg8118geecfbe862fbc	Young Mud Mephit	Молодой грязевой мефит
+03f29f32-d720-4081-bfea-bbbbffca5650	HalfElf_Melee	h6b0de476g1e88g455ega7cdgb4190bf76d75	Half-Elf	Полуэльф
 03f340c1-a26e-427e-968a-94c795015965	Chain_Quasit	h26d6ca64g5ce3g45a2g88f0g1b31085beb0c	Conjured Quasit	Призванный квазит
 041f7544-d1fc-446d-b439-2108c02896ed	Companion_Bear_7	hfdd421edgbb72g4689gafa7g5a030394ab90	Ursa Major	Ursa Major
 05157722-2144-4712-922b-20ae9ff5f88f	Cloaker_Phantasm	h23a8d794g1786g4040ga5ffg077997f9fce0	Phantasm	Фантазм
+07323556-2afa-432a-872c-546277124106	Human_Melee	h04bc07c0g17b0g411aga396g025a25071348	Human Fighter	Человек-боец
 0e40a847-a275-4eea-95d7-dd6bad6643ca	Flumph_Wildmagic	hb3102489g0011g499egae34g24a15cd6fd4e	Spectral Flumph	Призрачный фламф
 122ce989-2603-4bf4-a3ee-8b2513c39d5e	Shadow_Summon	h3f41731bg79dcg406ega670g45fca6686f6b	Shadow	Тень
+12c0a711-1459-48e2-a50e-7b792eee0918	Human_Commoner	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
 15928ca3-b38b-4303-9c1c-9945e5e719a1	Air_Myrmidon	h4454015dg5696g42a0ga864g2cc4228d7874	Air Myrmidon	Прислужник воздуха
+174a37a6-a376-4217-9c89-216d1b6c4848	LOW_HouseOfGrief_Cultist_Caster	h485b5a5fgedf0g47cdg8929g9b831d06b55b	Sharran Fidelian 	Шаритская охранница 
+191a895a-06e5-4c8c-a465-6506ed54d99a	HalfElf_Ranger	h6b0de476g1e88g455ega7cdgb4190bf76d75	Half-Elf	Полуэльф
 19d4154e-fda0-4a7e-bcea-677989c8104c	Helper_Countercharm			
 1a1fc113-a50f-4a6c-bf5f-fcd8afcbda53	DisplacerBeast_Illusion	h4d2a8973gb697g4794g9786g6a85270cb181	Displacer Beast	Ускользающий зверь
+1adca348-7066-4a79-96ec-d7264e6ba546	Sahuagin_Champion	h310165d0g9fceg4dd9gad6dg07d1f8b5ffe1	Sahuagin Champion	Сахваджин-воитель
 1d7bd5b7-1879-452d-980f-34a5ba58a389	AnimateDead_Ghoul_Flying	h648cf204g405dg446fga1c7g3ddf39b69d18	Flying Ghoul	Летающий упырь
 22309308-6060-42d5-acd3-02e0ab01c2c1	Mephit_Magma	h357898d8gaef4g420dgb069g8f07816a5af9	Young Magma Mephit	Молодой магматический мефит
 2337e270-3c93-4088-8439-7c7450b99179	Deva_PlanarAlly	haade74bdga00eg4c24g8bc3g1e70cadcabcd	Deva	Дэва
+27385ea6-d768-47ce-91b8-8d957c0aabd9	Steel_Watcher_Biped	h4e91f783gd66bg40bcg807ag0a259f51737c	Steel Watcher	Стальной страж
 27b9089b-9aef-44e9-aaf7-100e3e320823	IntellectDevourer_US	h70558015ga6b6g4059ga5acg19747200a72b	Us	«Мы»
 284b9c7f-1e04-48b7-af41-9029d1fa753c	Air_Elemental	h350c60d1g4e9dg4ba6g8089g213acefb5628	Air Elemental	Элементаль воздуха
 2ad47124-e41a-460e-b97a-f8e9efd32ed8	Earth_Elemental	ha77a4633g46c1g44f0ga3b3g454a070d8f39	Earth Elemental	Элементаль земли
 2b290dbd-0f5f-4a65-8d23-481fa40f7aa8	Companion_Bear_8	hd0e5af5dg3585g43a7g805dg9a679166f70a	Ursa Major	Ursa Major
 2f83206a-13c3-4ecb-a599-f6aa4708e149	ScryingEye	hecf7e42dg1656g447egb3b0gc642ab054ae6	Scrying Eye	Всевидящее око
+2fbd583e-0507-41c7-be06-15b1f77797d8	Cambion	h17e5e3f3ga8f7g4582gafc8gb03f036d8b64	Mizora	Мизора
 308da8fd-fb8e-4078-8991-a8ee678b49da	Chain_Imp	ha28bf9e4g05f0g459eg971fgcc31781723bb	Conjured Imp	Призванный бес
 31083c88-f888-4972-857a-9a9f3c827856	HoundOfIllOmen	h57ad5092g40c4g447cg8a5bg2533f84b78a6	Nimbus	Нимб
 32f19a95-cbd0-4c3e-965c-b5cbc3ab67cf	Companion_Raven_8	hb6437e3fg6a71g4f20gaf67g9a1d666e6f68	Corvus Major	Corvus Major
+3423bf45-3295-43d7-843b-fe0be417dc31	FlamingFist_Human_Melee_Defender	hca22c1faga182g47c4gb91cg48ec1e10b726	Flaming Fist Protector	Защитник Огненного Кулака
 34f9c38f-9c19-412c-9760-18dfb5a059fd	CRE_Githyanki_Inquisitor_VlaakithsMindSword	h09c404fdg606eg4117g9662gbeb1baa5c9f2	Mind-Claw of Tu'narath	Коготь разума Ту'Нарата
+35a45c77-70d6-4d36-8eab-5dbb90a50f1c	HalfOrc_Melee			
+3690bd38-c4b3-4f3b-89e2-270f95283c90	SHA_Nightsong	h3c788079g2520g441dg8f23g7f2666f18c11	Nightsong	Песня Ночи
 37ad50dd-f6fd-4962-a32d-15481bacab6d	MinorIllusion	h1f5a9798g3e72g4b72gacdeg5716545581f0	Illusory Double	Иллюзорный двойник
 39240785-d534-47fd-85c4-f4a80c00c98b	MinorIllusion	hd5c82adag80b3g47b4g9813g3aee961d84b3	Illusory Double	Иллюзорный двойник
 3c88c158-eebe-4e8a-bc20-e0c4ae336163	Spider_Tiny	h2297f446g3827g41c5gb832gee22c4510bc3	Crag Spider	Скальный паук
 3fa146c8-7fe0-44fd-9028-0ac2ccac2d44	Azer	hf85a886dgb5f1g4025gb85bg7e46685bd8a1	Azer	Эйзер
 405e65e2-a6c9-4418-9de6-b06978d033b7	AnimateDead_Ghoul	hd4f17b8cg94fdg464ega18aga8e825e8b359	Ghoul	Упырь
+41a2b951-d2cf-48fe-bdd8-945fdec653b2	HAV_Phasm	h828542acgae2fg4555gba5ega1e4627d7ec5	Phasm	Фазм
 42357531-f01e-4451-996f-a7ab9f336863	TWN_Brewer_Imp_Cold	h7b5310f9g5c3dg4af4gaccfga3491eec5a35	Cold Hallucination	Ледяная галлюцинация
 42da1663-b150-4e9b-abc8-8cdc7240fd56	Dryad_ConjureWoodlandBeings	h9bbbce69gd7bag4fabg90acg98a1c30dec2c	Dryad	Дриада
 445d9c41-2870-42f9-93e8-4a121d6de29c	AnimateDead_Skeleton	h95685f43gc82dg46ebg8893gfc9922cc57a8	Skeleton	Скелет
 4521a4d1-0940-41de-b4c2-0314b8c8f32d	Familiar_Frog	hb5ee9de4g471dg4d64g84f6g6ac7ea2022ab	Conjured Frog	Призванная лягушка
+456ac466-e1c3-4a13-8189-5b5036cdf26b	LOW_HouseOfGrief_Cultist_Melee	hbca65adbg5eadg4274gbe4eg551cdc0ff66d	Sharran Novice	Шаритка-неофитка
+4863708b-59b7-4ae3-b82f-614bd71caa7b	Ghast	hc6b2eca8g0f1ag4e44g826eg2cd2723731bf	Ghast	Вурдалак
 48cda2b7-04bc-40c2-81f5-1dddabcd15ab	Familiar_Crab	h3c63e20eg2be0g4bfcga9f4g3e7fc2e54e3f	Conjured Crab	Призванный краб
+49044a53-3559-4bd5-8a2b-174dff98b0a3	Orthon	ls::TranslatedStringRepository::s_HandleUnknown		
 4a54b4a2-8500-4207-964f-4ecfb9cdb778	MinorIllusion	h9acabc81g541cg487dga7e7gcbcef30d667e	Illusory Double	Иллюзорный двойник
 4ab10523-7e35-4a68-9afa-4839c484c579	Companion_Boar_5	h0a349199g118cg4058gac2dgce6e09ce426f	Verres Major	Verres Major
 4b2a85ba-2e6e-481e-a469-3a878d17eb1a	Zombie	h321958c5ga1bag4d77gbf0bg33ec556d943a	Zombie	Зомби
@@ -42,13 +57,18 @@ templateUuid	stats	displayNameHandle	name_en	name_ru
 4feb37e1-75c5-4025-8587-f9c4390f12e3	Helper_Countercharm			
 51a57276-0d58-46a6-b591-9438824403b1	HoundOfIllOmen_Splinter	h958c4df5g6df5g465fg98a5gc65499527e15	Splintered Shadow Hound	Гончая осколка тени
 51d358dc-3f03-4527-8881-20bde920f650	Helper_Countercharm			
+521632a8-8928-44f1-8b8a-3a5b774031c2	Elf_Ranger	hc5216023g2923g4736g8452geb57db4ad038	Elf	Эльф
 533d21da-878c-421d-a372-54e0125ae3bb	Companion_Bear_5	hd2340ebeg86d3g4090g819ag02aff7b1a31c	Ursa Major	Ursa Major
 557fec99-a8d7-466e-8b33-517082e5d8fb	Companion_Wolf_8	hf69b8d7fg15ecg4f4dg9d93gf1e1d626307a	Lupus Major	Lupus Major
+58876bb3-f26d-452f-911e-9cc01ebb36df	Human_Melee	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
+5b574b26-dfd8-49bc-87a1-11bd430ef0b9	FlamingFist_Dwarf_Melee_Defender	hb8964edbgbec1g4bf9gbd32g15c1a8eed86b	Flaming Fist Protector	Защитник Огненного Кулака
 5f3c0946-affb-4e95-a5b3-fd0a78d2dec8	MinorIllusion	h3230c5a2g9972g4afagbe10gce5e8490ef2f	Illusory Double	Иллюзорный двойник
 62fd6540-17dd-405e-b305-1d88d77e8a08	Companion_Wolf_11	h1be98449g5622g4511ga994g00d58d5c41fa	Lupus Optumus	Lupus Optumus
 637e4035-0368-44c9-8bce-53a639594fb7	SpiritualWeapon_Spear	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
 63854225-bfb0-4585-a427-ee47fcaabced	SpiritualWeapon_Greataxe	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
+6673e326-abbc-4f8b-87f4-3d05dee8f31f	Tiefling_Commoner	ha9eb4364g71a8g4baagb049g65bfe71d28c7	Tiefling	Тифлинг
 6708ae4b-8dcf-4812-bdba-fd5fe1c343f6	Cambion_PlanarAlly	hedb4ec86g3de9g4da3g8eaeg1aca7418c2e2	Cambion	Камбион
+696525ec-6f0f-41f5-a568-41fc946618b1	FlamingFist_Human_Melee_Attacker	hf6033695ge7a2g4c93g8025g16134c454d2b	Flaming Fist Guisarmier	Гизармистка Огненного Кулака
 6bca09a1-c649-4483-a10a-45b82af87d69	Companion_Worg	hd02ee347g4500g4c7bgbd8dg1525d446e4df	Worg Companion	Варг-спутник
 6beb5e0e-2557-4be3-854e-e8af7fb7723d	SpiritualWeapon_Trident	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
 6c06cda2-6e13-4663-a6f6-c4bb7564c10f	AnimateDead_Skeleton	h95685f43gc82dg46ebg8893gfc9922cc57a8	Skeleton	Скелет
@@ -61,15 +81,21 @@ templateUuid	stats	displayNameHandle	name_en	name_ru
 74a96845-f868-4843-8941-9dfa27be92ed	Companion_Wolf_7	h0851efd0gc66fg480dgadcdgd50da7b4f436	Lupus Major	Lupus Major
 74e37928-4361-4d5b-a304-0ba82f5e398a	Mephit_Mud_ConjureElemental	hf250d53cg16b8g4d8fga959g081b825eadf6	Mud Mephit	Грязевой мефит
 7542dc70-4f9d-439a-ba96-1bc0c1b89d9c	Companion_GiantSpider	hb4cba903g6178g449cgab14geafd9fbc36ef	Aranea	Aranea
+76c8a05f-5491-411d-97e7-c199e65384c0	Tiefling_Ranger	ha9eb4364g71a8g4baagb049g65bfe71d28c7	Tiefling	Тифлинг
 76e0d157-ac37-4ba9-ad32-5be603a18f2a	LOW_DevilsFee_Boar	h5f8fecd8g9e3ag47afgbfaagc0d9dad484e6	Gilded Hellsboar	Золоченый адский кабан
 7794f082-5483-42d2-9d5c-ee6a99de8703	Fire_Myrmidon	h27d04e3fg3b3dg42f2g81bcg156c7f4fc127	Fire Myrmidon	Прислужник огня
 79d2361b-32d4-4a8e-9f95-531a214600ce	Companion_GiantSpider_7	h70071649g7a20g422eg82abg4e7df9b84982	Aranea Major	Aranea Major
 7a74e578-0a94-4f66-a192-4cda690fc041	Companion_Raven_7	h333f1c04g431bg48f3gb9a8g70b8d3e21b95	Corvus Major	Corvus Major
 7c268674-e265-4d87-aca3-a2ed18d85816	TWN_Brewer_Imp_Poison	h060e52d3g41d3g4a0egb6e6gb09150f7a03a	Poison Hallucination	Ядовитая галлюцинация
+806815fc-a6ae-4ad0-b928-10c189597abb	Tiefling_Caster	hb8550e23gcaa2g43e9gb78ega8f8c30d6028	Tiefling Guard	Тифлинг-стражник
+809663b3-5df8-49eb-b89b-2aab141a6081	Sahuagin_Ranged	hceb1ae05gb843g427ag987bg515053723896	Sahuagin Hunter	Сахваджин-охотник
 8213faca-b4ca-44f3-84c0-2ece473a91ed	Companion_Wolf_7	hf465ead8g39b0g45e3gada4gbe7283c8c0ea	Wolf	Волк
+827aae38-7cb2-437d-9390-88297f3811aa	Human_Melee	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
 82d6ff04-db9d-4b02-82aa-fd4db21f5b7d	AnimateDead_Zombie__Horde	h1d79c26eg31abg413egaf32ga3062ff07ea3	Zombie	Зомби
+875c0e77-816d-4e1d-b850-d3f1112703ef	Halfling_Ranger	hdc2acabfg4912g49a6gbaa5g187efb6c9fb0	Halfling	Полурослик
 88a6c664-877c-4d6e-81ad-dd377df2634e	Fire_Elemental	hbaa775bagfe8eg4fe4gb383g6fc1916c661c	Fire Elemental	Элементаль огня
 8f878065-565d-4a74-9d7b-cc41fad7e720	Companion_Raven_Flock	h8e74a25dg7c94g44b5g8ef2g98af391cb1cc	Corvus	Corvus
+9074df7b-5e73-45e4-bea3-65c4b89ed303	Gnome_Melee	ha9f1f7a6geccag468fgb5c9g576eb56c741a	Gnome	Гном
 9100d053-dfad-4e6d-b638-dbc24b89644f	Spider_Giant_Ranged	h16edb279g86c2g421eg8192gadd1943fcd5d	Conjured Spider	Призванный паук
 929fdbf4-c05d-4cda-855f-18c47249434f	LOW_BasiliskGate_Companion_Wolf_11	h1be98449g5622g4511ga994g00d58d5c41fa	Lupus Optumus	Lupus Optumus
 93bca9b7-7817-4899-9376-3665bd95d822	MinorIllusion	he8f67120gdcb6g4091g91ffg94650e05190b	Illusory Double	Иллюзорный двойник
@@ -80,14 +106,21 @@ templateUuid	stats	displayNameHandle	name_en	name_ru
 9c4ebd30-418d-4840-9b77-e2999cc3d5d4	TWN_Brewer_Imp_Acid	ha51a6d3cge5b8g4ad3g9c18g7f14d75be72b	Acid Hallucination	Кислотная галлюцинация
 9e9fb855-135b-423f-a7ce-0e9c98e6d06f	MinorIllusion	h618ae231g65fag466agbcf1g2c1648d0ab9a	Illusory Double	Иллюзорный двойник
 9ed52ea6-0f17-4c94-b3b2-157ff1551dfc	WoodWoad_Dryad_Summon	hd41265a0g2956g42a4ga133ga52d3e4e4bec	Wood Woad	Вайда
+a196cb6b-eb71-43de-91de-a0181d544ccb	Human_Ranger	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
 a4ca1c8f-d59b-4393-9c06-987713f8f74d	FlamingSphere	h41611a1bgbe6dg4563g8bbfgbe0b444f8b31	Flaming Sphere	Пылающая сфера
 a4d03902-0382-4f88-866d-3bb2225a69a3	MinorIllusion	hffa7248dg482dg4ba1g82b0g1ff75c5d3e75	Cat	Кошка
+a5856190-08e3-4741-b697-8b1cbf03eaa1	Tiefling_Commoner	h6952434fg6833g4bd6ga5c1g34fe191647d3	Civilian	Мирный житель
 a6297d2a-5c08-4206-a661-00a776802160	Companion_Boar_8	h5de6b6d4gfbdeg4fadg9df2g074e023b0454	Verres Major	Verres Major
+a9bbf63d-03ed-4194-88ac-1ecb93eb8c07	Human_Commoner	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
 aa0bc9e6-65db-4471-9c35-8ff3412212d6	Companion_Boar_11	h63b9eaecg2876g4318gbb4dg111520975876	Verres Calamitosus	Verres Calamitosus
 ae379142-0051-4df0-ad01-f27292014705	AccursedSpectre_Primordial_Summon	h0756839cg8347g477bg99e1g84b96b290699	Primordial Spectre	Первозданный призрак
+aeae5751-315a-492c-af02-f89e91479978	Dwarf_Melee	h68419816g1d74g4032g8a21g38f296f9cc07	Dwarf	Дварф
+aee9bd36-e7ee-4c2f-8611-8f968535a5d0	Skeleton_Giant	h3b5bade4g7190g4fb2gb2efg32780910a4eb	Giant Skeleton	Гигантский скелет
 af547ac0-c5fb-481d-9d67-8da3799aef5a	Deva_PlanarAlly	haade74bdga00eg4c24g8bc3g1e70cadcabcd	Deva	Дэва
+afd7e198-b871-4825-8250-1cbb84f08791	LOW_HouseOfGrief_Cultist_Caster	hf5c799fdgaa38g4fe0gbee7g432b864d630e	Sharran Fidelian	Шаритский охранник
 b03f4282-ad07-4f6a-8ee5-a56ea3558a14	LOW_GreaseWizard_Mephit	h6f450f73g7ff8g4259gbcb5g0db5e4259496	Young Grease Mephit	Молодой жирный мефит
 b3098165-f613-4f1b-a792-62cba1285ec5	Halberd_Coins	h911568c7g8cf8g42ecg9c37g18f35dd62865	Coin Halberd	Алебарда из монет
+b3a343b2-8a69-455e-bb67-87e95e683ab0	Gnome_Ranger	h80b5a5a4g8d41g4505g9ee8g24be294c384b	Deep Gnome	Глубинный гном (свирфнеблин)
 b3b9353a-4b03-4599-bcc2-a0b86807f430	SpiritualWeapon_Halberd	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
 b40e3221-6b0a-44a5-8230-823552ad475c	AccursedSpectre_Mundane_Summon	h9ab31b59g88d4g4a55ga300g5a5270477e4a	Mundane Spectre	Простой призрак
 b428c4e0-d3ca-449c-a5c5-9e0fb310081a	Companion_Wolf_5	h46349823g648dg4b2fg90a1gc7e5d40544f5	Lupus Major	Lupus Major
@@ -97,7 +130,9 @@ b79527a1-a83d-4b23-82d5-a02b01638469	Water_Myrmidon	h94df802eg0d56g4877g98a6g008
 b7ce7396-1a43-49a3-8dd0-f41dc67f0a94	Companion_GiantSpider_11	h52c2ef2fg50bbg487dg9a87gdde5b6c2d43c	Aranea Aculeata	Aranea Aculeata
 b7f1c55b-5e2e-4272-aa73-7deba553d1c1	AnimateDead_Zombie__Horde	h1d79c26eg31abg413egaf32ga3062ff07ea3	Zombie	Зомби
 b8349b08-f161-46c3-bde3-a62db026a4b6	Helper_Countercharm			
+b9e7a9fb-05b9-4eed-b2fc-5e8a8ed86968	Elf_Ranger	hc5216023g2923g4736g8452geb57db4ad038	Elf	Эльф
 bdefb0d5-4cec-4878-9230-7d7dba7b62cf	MinorIllusion	h6ec73614gb9a8g44b6gadfdg838db4841887	Illusory Double	Иллюзорный двойник
+bdf4f7c8-a385-4af0-8fb9-b02805250ca3	Elf_Caster	hc5216023g2923g4736g8452geb57db4ad038	Elf	Эльф
 be212ed5-a622-4560-96be-0ee27ea1f913	Familiar_Cat	he83c7dcbgee96g448bgbc9dg7a16c5d18ed9	Conjured Cat	Призванная кошка
 be71d66c-5328-490f-b962-4fdb7ca2647f	Companion_Boar	h8fcdc1ffgc618g489bg9cbeg4a95daa7b2a1	Verres	Verres
 c00e7115-966b-429d-9098-0baad3fb6570	Mephit_Magma	hd53421d4g036fg444ag9b4egd3e7b18b8e20	Magma Mephit	Магматический мефит
@@ -106,13 +141,17 @@ c390b2fc-7039-4600-bd5d-e96380dd72e9	Companion_Raven_5	haeefec78g9817g4240ga000g
 c49e35a7-30e0-42fa-bddf-435f04c60062	MOO_TrapZombie	h321958c5ga1bag4d77gbf0bg33ec556d943a	Zombie	Зомби
 c4f8689e-ada6-42b1-9c3b-75b5587a12bc	LOW_Raphael_SoulSummon	hbde198d2g4ca9g4966g8a03gf59e6347f236	Screaming Soul Aggregate	Кричащее скопление душ
 c6ad9c71-43a9-410b-8e3e-219a0a7fddc8	Djinni_PlanarAlly	hb5a8f290g1a38g40ddgada4g172ab2f9d1d6	Djinni	Джинн
+c6e37b1e-e278-4dab-b7a6-9e10868c6eb7	LOW_HouseOfGrief_Cultist_Melee	h91f0f525g4afeg4ae8g9b55g652765c52155	Sharran Novice	Шарит-неофит
 c73770fb-465e-42c4-8faf-e611f1a0201c	Companion_Raven_11	h6f261209g9cd2g4adega28fg40436a9733b5	Corvus Celer	Corvus Celer
 c7a75636-a101-4920-a603-58efb6558bcb	Zombie_FungalInfestation	h33139592g2fa2g46a1ga4f5g5c610d08232e	Fungal Zombie	Грибной зомби
 c7f03941-b89c-4aa3-b74a-ad358b000331	MinorIllusion	h96264672g8267g4fd7g8b86g3493b0edf24a	Illusory Double	Иллюзорный двойник
+c91eb69c-00e1-40a6-a71f-1450596ac35d	FlamingFist_Dwarf_Melee_Attacker	h8abc0ee5ga189g4a08g9c02gefe31a560841	Flaming Fist Guisarmier	Гизармистка Огненного Кулака
 c9d74a0f-4022-4113-ac06-05828dfa85a1	MinorIllusion	h32ee883fg97ecg4b07g8fcagbea009c78dc7	Illusory Double	Иллюзорный двойник
+ca6148ec-5c6a-48d0-9f7f-8ffa6d8005eb	Human_Commoner	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
 ca66e982-91f6-4b60-8ebc-d4c4f2568f0c	Companion_Bear_7	hfdd421edgbb72g4689gafa7g5a030394ab90	Ursa Major	Ursa Major
 ca69f1a8-28c6-4eb3-863e-fa95040dc7e7	Companion_Raven	hefa2b8dfga29ag43c0g8894g2066876e80ce	Corvus	Corvus
 cc908c12-5f3f-42ae-b28c-c215c396b4bf	MinorIllusion	h91694715g52fcg44c9g817fgf34474a39792	Illusory Double	Иллюзорный двойник
+cd569210-c351-4b3b-98d6-a502a8f72047	Halfling_Ranger	hdc2acabfg4912g49a6gbaa5g187efb6c9fb0	Halfling	Полурослик
 d243badc-a763-4d9e-8037-2da9c3e39d5e	GuardianOfFaith	h2ac268f1g864bg4b3fg926agc4c3f3282cbc	Guardian of Faith	Страж веры
 d24581d5-dfb8-496d-ae86-c0b0a00e53f6	AccursedSpectre_Feeble_Summon	hb08828fdg3e12g4c3eg9c8bg3aa5af471856	Feeble Spectre	Хилый призрак
 d4111267-1310-4663-a9f6-281a9f58221f	WakeTheDead_Ghoul	hd4f17b8cg94fdg464ega18aga8e825e8b359	Ghoul	Упырь
@@ -121,23 +160,35 @@ d58976d5-ab26-41e5-a87a-26b3e27278ba	MinorIllusion	hc338eb32g6155g43c9g90fcg5960
 d642d398-f349-4eab-b98c-a82cbda19918	Companion_Bear	hdea6e468g7f71g48f6gaf6fg36fce0dfa091	Ursa	Ursa
 d726d0f6-370c-4642-908d-f76e6619998e	MinorIllusion	h3261d28bga702g4b30g9e5egb77519a6e551	Illusory Double	Иллюзорный двойник
 d779b7f9-2c7b-4f85-b914-f09e00c117f2	Familiar_Rat	h791ab1a4g1ac6g428ag8f25g93f694d544d5	Conjured Rat	Призванная крыса
+dc2909fb-1335-4b89-9042-b3a4aa5aa05a	Dwarf_Ranger	h68419816g1d74g4032g8a21g38f296f9cc07	Dwarf	Дварф
 dc33b3a3-60ba-462b-9dd2-f8327491c7db	Companion_GiantSpider_8	hdfa1796bg5792g4b53g8fafg858e15ac7380	Aranea Major	Aranea Major
 dcb87672-84d5-4d18-9f1d-30ee66a69cc3	SpiritualWeapon_Greatsword	h7ddc1889gbb9cg4ae2gb0a4g38d06dab718d	Spiritual Weapon	Призрачное оружие
 dcbaa902-e45c-41fa-b238-19541402961e	GraspingVine	he5d52787g10deg436agb73fg4cd3798eb8db	Grasping Vine	Цепкая лиана
 df74b830-20ec-4fc3-b09e-3b82e7db8f80	Companion_Bear_11	h01acd116gd535g48a7g838dgf79736d68e29	Ursa Ingens	Ursa Ingens
+e117f546-d817-42cb-a6b7-b9eecd3598e4	Werewolf	h7a986024g5973g4c08g894bg9b8cdf5c0b67	Werewolf	Волк-оборотень
 e3161996-d439-45ff-a42a-3fdb3f76b9f4	Companion_GiantSpider_5	h752eaa8aga621g4f92g830ag5a4420b95987	Aranea Major	Aranea Major
 e7191344-8bd6-4587-a4a5-0431c6882892	Zombie	h4d0ecc52gc456g47d4ga25fg8b6fe6a53493	Reanimated Corpse	Поднятый труп
+e72703ea-c0dc-44a1-aab8-d7b7269f7458	Shadow_Mastiff	h9fcaad02g0f06g45c7gb7feg37f1e053d728	Shadow Mastiff	Теневой мастиф
 e8169a2a-e140-407b-aa4f-1fc0e5d57a5d	MinorIllusion	hb78d8231g0f4dg478egb0beg1b223727b63f	Illusory Double	Иллюзорный двойник
+eafd5b63-6518-4f71-828f-734dd83fabc2	Human_Caster	h47949b72g8f8dg4a90gb81dg8568cfacef4b	Human	Человек
 ecdffa46-80bd-41d2-8a50-4460a2810672	Familiar_Raven	h50538accg0a5bg4d12gb100g722ec043d963	Quothe	Куоте
 eddf2b83-21d3-4d6f-b958-c30f00dbbb92	MageHand	h50f1ea97gc601g47b9g94cegf7191f1083e0	Mage Hand	Магическая рука
+eea4b002-cadc-43d5-a096-b2951d9f15ee	HalfElf_Melee	h6b0de476g1e88g455ega7cdgb4190bf76d75	Half-Elf	Полуэльф
 f0feb291-50d1-4757-9749-de165e14c4ed	Elemental_Lava	h6caad9e7g3d4bg4abfgb7bdge48f18319574	Lava Elemental	Лавовый элементаль
+f105c89a-35d8-4fc3-83c8-a2404e449b3c	Gnome_Deep_Ranger	h4173aa3cgbaaag478fg9635g3adccdbe5bd6	Deep Gnome	Глубинный гном (свирфнеблин)
 f1876ebc-8a68-410a-885f-21f991a5df09	Zombie	h1404662eg03c8g40cdg95acgcce77cdc98f4	Connor Vinderblad	Коннор Виндерблад
 f1b30e64-6f44-484f-8f90-f9d0c34a6e8c	MinorIllusion	h120a75adg2de7g40begbd2ag93a1b9dbad2e	Illusory Double	Иллюзорный двойник
 f21e144a-3237-4faa-a99c-a15e1937bc2c	Water_Elemental	h5c3d632bgc763g4861g88f0g0b0bac477bb1	Water Elemental	Элементаль воды
 f2c424e6-86e6-44e2-b04e-928482e9a76f	MinorIllusion	h6d6dcd74g9fdag4d04g84cag6bc1b1384d80	Illusory Double	Иллюзорный двойник
 f33a4f90-f94e-4ed9-a6b1-0912e6b36c59	MinorIllusion	h1a13846cgfebag423fgb843g207ea46f78aa	Illusory Double	Иллюзорный двойник
 f424693b-13f4-4cce-987b-7d75748c87e0	Mummy_CreateUndead	h8f6dfb43g11a9g4667g94dbgc1d69fbc1ea8	Mummy	Мумия
+f45c382a-067f-4ab5-a356-e9788c321017	Gnome_Caster	ha9f1f7a6geccag468fgb5c9g576eb56c741a	Gnome	Гном
+f60c5267-0d3d-40d3-bc1b-ad043351e221	Dwarf_Commoner	had93969fg1828g4182g898ag5d9ab0673cb1	Dwarf Guard	Дварф-стражник
 f756eba3-1140-4be4-96f7-ca9706be60b6	Companion_Boar_7	hfc6a4223ga275g48cdg9575gaf75e276b706	Verres Major	Verres Major
 f7f22579-ce4d-4a3d-b328-f8bdb231206d	TWN_Brewer_Imp_Fire	hc922c2ddga223g45faga056g8358e6615572	Fire Hallucination	Огненная галлюцинация
+f97ccc2e-5fab-4be1-a1c9-118b3d4ca4b6	Elf_Caster	hc5216023g2923g4736g8452geb57db4ad038	Elf	Эльф
+fb2bbd97-c390-4dac-b6b8-815937f865fc	END_KuotoaAlly_Melee	h971915a8g1b3dg4d8dg9a6cgef9edd7cd91b	Kuo-Toa	Куо-тоа
 fb497660-2eb3-4757-bf6d-b8815b577e7e	GuardianOfFaith	h2ac268f1g864bg4b3fg926agc4c3f3282cbc	Guardian of Faith	Страж веры
+fc3ff4f7-eff0-4512-a82d-2bac0336f76a	Tiefling_Melee	ha9eb4364g71a8g4baagb049g65bfe71d28c7	Tiefling	Тифлинг
 fe8c3f06-cc26-4f72-baa8-5706fb0140bb	MinorIllusion	he4b69f44g3cb8g477egab7bg24bcce100ea0	Illusory Double	Иллюзорный двойник
+ffb05cca-cf38-4586-981f-7dca89092ff5	Owlbear_Cub	h1dc8c028gbc57g4befg9ce0g94f286d7246d	Owlbear Cub	Детеныш медвесыча
